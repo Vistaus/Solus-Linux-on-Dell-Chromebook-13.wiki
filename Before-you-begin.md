@@ -1,4 +1,4 @@
-**The steps on this page only are a one-time only thing. If you've done all of this and installed Solus, then you won't have to follow these steps ever again!**
+**Important: the steps on this page only are a one-time only thing. If you've done all of this and installed Solus, then you won't have to follow these steps ever again! In that case, you can skip to the next page.**
 
 Before you begin, you should make sure that you have the following:
 
