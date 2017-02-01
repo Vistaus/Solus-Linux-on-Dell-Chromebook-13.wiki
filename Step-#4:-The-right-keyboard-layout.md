@@ -8,8 +8,10 @@
 * After you've typed your password, hit the Enter button.
 * Confirm that you want to install all of the suggested packages.
 * When it's done installing all of the packages, enter the following command:
-`cd Downloads/xkeyboard-config-chromebook`
+`sudo eopkg it util-macros libx11-devel`
 * Then issue the following command:
+`cd Downloads/xkeyboard-config-chromebook`
+* And then:
 `./autogen.sh --prefix=/usr`
 * When that's done, issue:
 `make -j3`
